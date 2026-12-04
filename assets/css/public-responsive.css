@@ -1,0 +1,320 @@
+/* Shared responsive overrides for public/user-facing pages. */
+
+:root {
+    --public-navbar-offset: 88px;
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+.navbar-brand {
+    max-width: min(100%, 280px);
+}
+
+.navbar-brand img {
+    flex-shrink: 0;
+}
+
+.navbar-collapse {
+    max-width: 100%;
+}
+
+.page-header,
+.page-content {
+    overflow: hidden;
+}
+
+.breadcrumb {
+    flex-wrap: wrap;
+    row-gap: 0.35rem;
+    word-break: break-word;
+}
+
+.breadcrumb-item {
+    min-width: 0;
+}
+
+.breadcrumb-item.active {
+    overflow-wrap: anywhere;
+}
+
+.pagination {
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.pagination .page-link {
+    margin: 0 !important;
+}
+
+.search-box form.d-flex {
+    gap: 0.75rem;
+}
+
+.search-box form.d-flex .form-control {
+    min-width: 0;
+}
+
+.search-box form.d-flex .btn {
+    flex-shrink: 0;
+}
+
+.modal-header {
+    gap: 0.75rem;
+}
+
+.modal-header .d-flex {
+    flex-wrap: wrap;
+}
+
+.modal-header .btn,
+.modal-header .btn-close {
+    flex-shrink: 0;
+}
+
+.pengaduan-item .d-flex.justify-content-between.align-items-center {
+    gap: 0.75rem;
+}
+
+.pengaduan-item h5,
+.pengaduan-item .summary-number,
+.content-card h1,
+.content-card h2,
+.content-card h3,
+.content-card h4,
+.content-card h5,
+.content-card h6 {
+    overflow-wrap: anywhere;
+}
+
+.mobile-stack-table {
+    width: 100%;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-toggler {
+        padding: 0.25rem 0.75rem !important;
+        font-size: 1.25rem !important;
+        line-height: 1 !important;
+        color: rgba(0, 0, 0, 0.65) !important;
+        background-color: transparent !important;
+        border: 1px solid rgba(0, 0, 0, 0.15) !important;
+        border-radius: 0.375rem !important;
+        box-shadow: none !important;
+        width: auto !important;
+        height: auto !important;
+    }
+
+    .navbar-toggler:focus {
+        box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25) !important;
+    }
+
+    .navbar-toggler-icon {
+        width: 1.5em !important;
+        height: 1.5em !important;
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2833, 37, 41, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+    }
+
+    .page-header {
+        padding-top: 104px !important;
+        padding-bottom: 40px !important;
+        min-height: 0 !important;
+    }
+
+    .page-header .display-4,
+    .page-header .display-5 {
+        font-size: clamp(1.9rem, 7vw, 2.75rem);
+    }
+
+    .navbar-collapse {
+        background: rgba(255, 255, 255, 0.98);
+        margin-top: 0.75rem;
+        padding: 0.75rem 1rem;
+        border-radius: 16px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    .navbar-nav .nav-link {
+        padding-left: 0.5rem !important;
+        padding-right: 0.5rem !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .page-header {
+        padding-top: 96px !important;
+        padding-bottom: 32px !important;
+    }
+
+    .page-header .row > [class*="col-"] + [class*="col-"] {
+        margin-top: 1.25rem;
+    }
+
+    .search-box form.d-flex {
+        flex-direction: column;
+    }
+
+    .search-box form.d-flex .btn {
+        width: 100%;
+    }
+
+    .pagination {
+        justify-content: center;
+    }
+
+    .pagination .page-link {
+        padding: 0.55rem 0.8rem !important;
+        font-size: 0.9rem;
+    }
+
+    .pengaduan-item .d-flex.justify-content-between.align-items-center {
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+
+    .pengaduan-item .badge,
+    .pengaduan-item .pengaduan-status {
+        align-self: flex-start;
+    }
+
+    .modal-dialog {
+        margin: 0.75rem;
+    }
+
+    .modal-header {
+        align-items: flex-start;
+    }
+
+    .modal-header .d-flex {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .mobile-stack-table thead {
+        display: none;
+    }
+
+    .mobile-stack-table,
+    .mobile-stack-table tbody,
+    .mobile-stack-table tr,
+    .mobile-stack-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .mobile-stack-table tr {
+        border: 1px solid rgba(0, 0, 0, 0.08);
+        border-radius: 14px;
+        padding: 0.75rem 0.9rem;
+        margin-bottom: 0.9rem;
+        background: #fff;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .mobile-stack-table td {
+        border: 0 !important;
+        padding: 0.45rem 0 !important;
+        text-align: left !important;
+        white-space: normal !important;
+    }
+
+    .mobile-stack-table td::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 0.2rem;
+        font-size: 0.78rem;
+        font-weight: 700;
+        color: #6c757d;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+    }
+
+    .mobile-stack-table td[data-label="Aksi"] .d-flex,
+    .mobile-stack-table td[data-label="Status"] .d-flex {
+        align-items: flex-start !important;
+    }
+
+    .mobile-stack-table td[data-label="Aksi"] .btn,
+    .mobile-stack-table td[data-label="Aksi"] .badge {
+        width: auto;
+    }
+
+    .table-responsive {
+        overflow: visible;
+    }
+
+    .login-card,
+    .register-card,
+    .content-card,
+    .attachment-card {
+        border-radius: 16px !important;
+    }
+
+    .login-header,
+    .register-header,
+    .login-body,
+    .register-body,
+    .card-body {
+        padding-left: 1.25rem !important;
+        padding-right: 1.25rem !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    :root {
+        --public-navbar-offset: 78px;
+    }
+
+    .navbar-brand {
+        max-width: 220px;
+        font-size: 0.96rem;
+    }
+
+    .navbar-brand img {
+        height: 30px !important;
+        margin-right: 8px !important;
+    }
+
+    .page-header {
+        padding-top: 90px !important;
+        padding-bottom: 24px !important;
+    }
+
+    .page-header .lead {
+        font-size: 1rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1rem !important;
+    }
+
+    .btn-attachment,
+    .search-box .btn,
+    .btn-login,
+    .btn-register {
+        width: 100%;
+    }
+
+    .login-header i,
+    .register-header i {
+        font-size: 2.35rem !important;
+    }
+}
